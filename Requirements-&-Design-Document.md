@@ -56,14 +56,19 @@ The three mentioned modules will be deployed using GitHub workflows, later combi
 
 ## Software Modeling
 ### Use Case and Sequential Model
+<img width="841" alt="sequential_model" src="https://github.com/user-attachments/assets/865d8dd5-b6d2-4868-93e7-5ef90da9c163">
+
 ### Entity Relationship Diagram
+<img width="1126" alt="ers" src="https://github.com/user-attachments/assets/3ff23151-2efd-4d07-bfb6-c8470b3ff125">
+
 ### Data Flow Diagram
 <img width="724" alt="data_flow" src="https://github.com/user-attachments/assets/a720a89e-ad25-41df-86f2-57c25951842f">
 
 ## Design
 ### Infrastructure Architecture Design
-### GUI Mockups
+![architecture_design](https://github.com/user-attachments/assets/989f8445-c65d-430d-a7f5-4181ca8a0340)
 
+### GUI Mockups
 _Home page_
 <img width="1280" alt="home_page" src="https://github.com/user-attachments/assets/575c3d4f-fabf-4d93-84dc-c1b55db8a84d">
 
@@ -82,5 +87,7 @@ _Accounts page_
 
 ### Release Strategy
 Through the development process, changes are uploaded to GitHub and later deployed to different environments to Azure though the use of GitHub workflows. Furthermore, branch protection rules ensures that pull requests, branch merging, and environment advances are reviewed by multiple developers, ensuring the maintaining of the quality standard.
+
 ## Software Quality Assurance (SQA)
 ### Test Plan
+The system will include tests for important features such as adding, modifying, and deleting accounts while testing for both common cases and edge cases. This helps ensure that the frontend and backend continue communicating without issue.
